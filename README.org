@@ -2,6 +2,16 @@
 :ID: orgnote-client
 :END:
 
+  #+begin_quote
+   *IMPORTANT*
+
+   This project has moved to the [[https://github.com/Artawower/orgnote][OrgNote monorepo]].
+
+   The source code is now maintained in [[https://github.com/Artawower/orgnote/tree/master/orgnote-client][orgnote-client]].
+
+   This repository is no longer maintained. Please open issues and pull requests in the monorepo.
+   #+end_quote
+
 #+html: <div align='center'>
 #+html: <img align='center' src='./images/image.png' width='256px' height='256px'>
 #+html: </div>
